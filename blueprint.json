@@ -1,0 +1,25 @@
+{
+  "name": "newsletter",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Newsletter and email marketing platform like listmonk or Plunk: subscribers and lists with double opt-in, segments, a block email editor, campaigns sent fast to millions without duplicates, one-click unsubscribe, bounce and complaint handling, open and click stats, automations and a public archive. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or Next.js",
+    "NestJS",
+    "PostgreSQL",
+    "Amazon SES / Postmark / SMTP"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in knadh/listmonk, useplunk/plunk, Keila, Mautic, RFC 8058 (one-click unsubscribe), Gmail and Yahoo bulk sender requirements (2024) and MJML (no code copied)"
+}
